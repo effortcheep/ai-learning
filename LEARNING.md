@@ -48,8 +48,12 @@ Your personalized path: ~1080.5 hours across 19 phases.
 | 2026-08-12 | 14-agent-engineering/02-rewoo-plan-and-execute | 2/3 | 掌握 Planner/Worker/Solver 三角色与 #E 引用替换；拓扑排序依赖理解到位；分清 ReWOO 省 token 原因；Q3 选型（ReWOO vs ReAct）混淆需复习
 | 2026-08-12 | 14-agent-engineering/03-reflexion-verbal-rl | 2/3 | 理解 Actor/Evaluator/Self-Reflector 组件与 episodic memory=把反思注入下次 prompt；看懂 baseline 无记忆卡死 vs 有记忆收敛的对比；Q3 混淆 Reflexion 无效场景（已成功/外部失败）
 | 2026-08-12 | 14-agent-engineering/04-tree-of-thoughts-lats | 3/3 | 用 Game of 24 手玩建立"搜索=多路径+换路"直觉；掌握树节点/展开/打分/剪枝概念；BFS=逐层展开+sort前8防组合爆炸；UTM MCTS 细节未深入（留待 Review 可选）
+| 2026-08-12 | 14-agent-engineering/06-tool-use-and-function-calling | 1/2 | 生产实战线（deepseek-prod-agent 分支）：接入真实 DeepSeek API，模型自主调用 add/multiply/classify；验证器三态（坏枚举/缺字段/好调用）全部正确返回不崩溃；理解 messages 中 assistant+tool_calls 与 tool 关联机制；Q1 混淆 BFCL 2026 未解决问题（单轮已解决 vs 长链/记忆/动态决策未解决）
+| 2026-08-12 | 14-agent-engineering/07-memory-virtual-context-memgpt | 1/2 | 理解上下文=虚拟内存（RAM 主上下文/磁盘外部存档/内存工具 page in-out）；跑通 写-驱逐-summarize-page in 链路；conversation_search 翻 evicted 记忆；Q1 混淆记忆中毒（安全注入）vs 记忆腐烂（性能/占存储）
 
 ## Review queue
 - 02-vectors-matrices-operations：逆矩阵存在条件（det ≠ 0，方阵是必要非充分）
 - 02-rewoo-plan-and-execute：Agent 模式选型——ReAct 适合短/未知环境/需响应式处理，ReWOO 适合结构化/已知工具/可并行
 - 03-reflexion-verbal-rl：Reflexion 无效场景——已首次成功、外部失败（网络/工具）、反思变迷信
+- 06-tool-use-and-function-calling：BFCL 2026 未解决问题——单轮函数调用已近解决，未解决的是记忆/动态决策/长链工具调用/幻觉检测
+- 07-memory-virtual-context-memgpt：记忆中毒=攻击内容被存储并重新摄入（安全），记忆腐烂=旧事实淹没检索（性能，用压缩/TTL 修复）
