@@ -47,6 +47,7 @@ Your personalized path: ~1080.5 hours across 19 phases.
 | 2026-08-12 | 14-agent-engineering/01-the-agent-loop | 3/3 | 理解 ReAct 三要素与轮次预算；掌握错误-as-observation 恢复机制；用手写 demo 验证幻觉工具恢复；分清 LLM=自动补全器 vs Agent=循环
 | 2026-08-12 | 14-agent-engineering/02-rewoo-plan-and-execute | 2/3 | 掌握 Planner/Worker/Solver 三角色与 #E 引用替换；拓扑排序依赖理解到位；分清 ReWOO 省 token 原因；Q3 选型（ReWOO vs ReAct）混淆需复习
 | 2026-08-12 | 14-agent-engineering/03-reflexion-verbal-rl | 2/3 | 理解 Actor/Evaluator/Self-Reflector 组件与 episodic memory=把反思注入下次 prompt；看懂 baseline 无记忆卡死 vs 有记忆收敛的对比；Q3 混淆 Reflexion 无效场景（已成功/外部失败）
+| 2026-08-12 | 14-agent-engineering/04-tree-of-thoughts-lats | 3/3 | 用 Game of 24 手玩建立"搜索=多路径+换路"直觉；掌握树节点/展开/打分/剪枝概念；BFS=逐层展开+sort前8防组合爆炸；UTM MCTS 细节未深入（留待 Review 可选）
 
 ## Review queue
 - 02-vectors-matrices-operations：逆矩阵存在条件（det ≠ 0，方阵是必要非充分）
