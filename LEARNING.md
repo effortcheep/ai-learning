@@ -5,6 +5,8 @@
 ## Mission
 职业转型：想从零打好 AI 工程基础，把知识体系建扎实，为进入 AI 相关岗位做准备。最终目标是亲手构建并交付一个自主智能体（Agent）。
 
+> 2026-08-12 路径调整：跳过 Phase 2-13，直接切入 Phase 14 Agent Engineering 以尽快实现 Agent 目标。后续按需补齐缺口。
+
 ## Placement
 - Date: 2026-08-12
 - Score: 2/10 — Math & Statistics 0/2, Classical ML 0/2, Deep Learning 0/2, NLP & Transformers 0/2, Applied AI 2/2
@@ -15,25 +17,25 @@
 | Phase | Name | Status | Est. hours |
 |-------|------|--------|------------|
 | 0 | Setup & Tooling | Skip | -- |
-| 1 | Math Foundations | Do | 23 |
-| 2 | ML Fundamentals | Do | 21 |
-| 3 | Deep Learning Core | Do | 15 |
-| 4 | Computer Vision | Do | 27 |
-| 5 | NLP — Foundations to Advanced | Do | 30 |
-| 6 | Speech & Audio | Do | 18 |
-| 7 | Transformers Deep Dive | Do | 14 |
-| 8 | Generative AI | Do | 14 |
-| 9 | Reinforcement Learning | Do | 13 |
-| 10 | LLMs from Scratch | Do | 26 |
-| 11 | LLM Engineering | Do | 17 |
-| 12 | Multimodal AI | Do | 65 |
-| 13 | Tools & Protocols | Do | 24.5 |
+| 1 | Math Foundations | Skip | -- |
+| 2 | ML Fundamentals | Skip | -- |
+| 3 | Deep Learning Core | Skip | -- |
+| 4 | Computer Vision | Skip | -- |
+| 5 | NLP — Foundations to Advanced | Skip | -- |
+| 6 | Speech & Audio | Skip | -- |
+| 7 | Transformers Deep Dive | Skip | -- |
+| 8 | Generative AI | Skip | -- |
+| 9 | Reinforcement Learning | Skip | -- |
+| 10 | LLMs from Scratch | Skip | -- |
+| 11 | LLM Engineering | Skip | -- |
+| 12 | Multimodal AI | Skip | -- |
+| 13 | Tools & Protocols | Skip | -- |
 | 14 | Agent Engineering | Do | 42 |
-| 15 | Autonomous Systems | Do | 20 |
-| 16 | Multi-Agent & Swarms | Do | 28 |
-| 17 | Infrastructure & Production | Do | 32 |
-| 18 | Ethics, Safety & Alignment | Do | 31 |
-| 19 | Capstone Projects | Do | 620 |
+| 15 | Autonomous Systems | Skip | -- |
+| 16 | Multi-Agent & Swarms | Skip | -- |
+| 17 | Infrastructure & Production | Skip | -- |
+| 18 | Ethics, Safety & Alignment | Skip | -- |
+| 19 | Capstone Projects | Skip | -- |
 
 Your personalized path: ~1080.5 hours across 19 phases.
 
@@ -41,6 +43,7 @@ Your personalized path: ~1080.5 hours across 19 phases.
 | Date | Lesson | Quiz | Note |
 |------|--------|------|------|
 | 2026-08-12 | 01-math-foundations/01-linear-algebra-intuition | 3/3 | 起点为 0（不清楚矩阵定义），通过手算点积/矩阵行与向量相乘/秩建立直觉；牢固掌握 LoRA 低秩思想
+| 2026-08-12 | 01-math-foundations/02-vectors-matrices-operations | 2/3 | 熟练手算矩阵乘与形状推断；区分逐元素 vs 矩阵乘；初步理解逆=撤销、det=0 无逆；对 ReLU/max 概念生疏后经例算掌握
 
 ## Review queue
-<empty for now — /learn adds lessons the quizzes flag>
+- 02-vectors-matrices-operations：逆矩阵存在条件（det ≠ 0，方阵是必要非充分）
